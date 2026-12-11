@@ -168,12 +168,21 @@ https://d47ddb99.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3
 
 
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/VN1c9Ztw/20240823_022636.png" group-title="𝐈𝐧𝐝𝐢𝐚𝐧",Zee Cinema HD
+#EXTINF:-1,Zee Cinema HD
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ZeeCinemaAPAC.m3u8
+
+#EXTINF:-1,Zee Action
+https://drk6xq0vhn.gpcdn.net/hls/zee_action_y1kb7mn3xd8vr5w_720/index.m3u8
 
 #EXTINF:0,Star Utsav Movies
 #EXTVLCOPT:network-caching=1000
 http://163.61.226.31:9981/stream/channelid/1225596390?profile=pass
+
+#EXTINF:-1,Sony Max
+https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8
+
+#EXTINF:-1,Sony Max 2
+https://drk6xq0vhn.gpcdn.net/hls/sony_max_2_h2gn8bv4sk6tp9m.m3u8
 
 #EXTINF:0,B4U Kadak 
 #EXTVLCOPT:network-caching=1000
@@ -223,14 +232,22 @@ https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-mp2ar4ca425xo.m3u8
 
 #EXTINF:0,The Movie Club +2 
 #EXTVLCOPT:network-caching=1000
-https://d3gnyty2vddhsg.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ytipwjqub3kf8/TMC2_IN.m3u8?ads.ads_cdn=cf&ads.cdn=cf
+https://d3gnyty2vddhsg.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ytipwjqub3kf8/TMC2_IN.m3u8
 
 #EXTINF:-1,Hindi Movie Classic 24
 https://vods2.aynaott.com/hindimovies/index.m3u8
 
+#EXTINF:-1,Hindi Movies 3
+https://vods2.aynaott.com/hindimovies/index.m3u8
+
+#EXTINF:-1,All Time Movies
+https://samitaorigin.tangotv.in/ALLTIMEMOVIES/SAMITAORIGIN/index.m3u8
+
 #EXTINF:0,Bollygold
-#EXTVLCOPT:network-caching=1000
-https://go.skym3u.dev/live/c66a25/0ef8b9f8fe18661c7404e683cfd04436a726823c44d76968b0ce3ee465bf9cde28d2eaaea04a613fd57adb0f5ee6fd75d53565055431d5299947df.m3u8?s=dcc106&id=kgpz.m3u
+https://jmp2.uk/stvp-IN4000600Q
+
+#EXTINF:-1,Bollywood Classic
+https://hls02ns.antenaplay.ro/hls/bollywood-sd/index.m3u8
 
 #EXTINF:-1,NH Bolly Flix
 https://cc-r5hupcym5oehh.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-r5hupcym5oehh/SBUM/RunnTV/BollyFlix_IN/BollyFlix_IN.m3u8
@@ -254,6 +271,11 @@ https://avaserieshls.wns.live/hls/stream.m3u8
 
 
 
+#EXTINF:-1,Sony Movies
+https://a-cdn.klowdtv.com/live1/smc_720p/chunks.m3u8
+
+#EXTINF:-1,Sony Pix
+https://drk6xq0vhn.gpcdn.net/hls/sony_pix_t8pz2vb6gd4ry1m.m3u8
 
 #EXTINF:0,EPIX TV
 #EXTVLCOPT:network-caching=1000

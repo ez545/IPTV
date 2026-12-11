@@ -2,139 +2,159 @@
 
 #EXTINF:-1 group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢" tvg-logo="https://i.postimg.cc/0215t9fT/btv.png",BTV
 https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/28VMF8hx/btv-news.png" group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢",BTV News
-https://btv.hridoytv-channel.workers.dev/news.m3u8
-#EXTINF:0,BTV Chattogram
+
+
+#EXTINF:0 group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢",BTV Chattogram
 #EXTVLCOPT:network-caching=1000
 https://tvsen6.aynaott.com/TjGR1cgnhxfhxfgnfgnj/index.m3u8
-#EXTINF:55,ATN Bangla
+
+#EXTINF:0 group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢",ATN Bangla
 #EXTVLCOPT:network-caching=1000
 https://tvsen5.aynaott.com/xftyxmxymnmyumytu/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/W3WS3tVK/20240822-225402.png" group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢",Channel i
 https://tvsen6.aynaott.com/FNHpYdrthsdrthshhh/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/rsDjtcFp/20240822_225424.png" group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢",Ekushe TV
 https://tvsen6.aynaott.com/y4mEVZNAbxfgjfj/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/3rqnQyn0/20240822-225501.png" group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢",N TV
 https://tvsen5.aynaott.com/xV4jEfdbtundrhurntd/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/fy1KcFJf/20240822_225533.png" group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢",RTV
 https://tvsen5.aynaott.com/drtnsxursudrttnmnmftjtjk/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/5NFp4xR7/20240822-225600.png" group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢",Boishakhi
 https://tvsen6.aynaott.com/cvnhkyoetRtWZM57/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Zqgx8hm1/20260430-184013.png" group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢",Channel 1
 http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel1bd.stream/playlist.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/L83Ngf3C/banglavision.webp" group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢",Banglavision
 https://tvsen5.aynaott.com/tgUzrtunsdrhnsn/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/xTz0Qj3G/DESH-TV1.png" group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢",Desh TV
 https://tvsen6.aynaott.com/ryFkXfhmcgjfhfhfnf/index.m3u8
-#EXTINF:-1,My TV
+
+#EXTINF:-1 group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢",My TV
 https://tvsen6.aynaott.com/XMpHxfjhxdhxjh/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/W4SwWtd3/20240822-225840.png" group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢",ATN News
 https://tvsen6.aynaott.com/da6WMXAksrtyhsysry/index.m3u8
+
 #EXTINF:-1 group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢" tvg-logo="https://i.postimg.cc/PxxzBhDM/20240822-230101.png",Mohona Tv 
 https://drk6xq0vhn.gpcdn.net/hls/mohona_tv.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Tw4qxSqv/20240822-230126.png" group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢",Bijoy Tv
 https://tvsen6.aynaott.com/N8Xfbsdhsdhsdhb/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/QCKgdb09/20240822-230145.png" group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢",Somoy Tv
 https://tvsen6.aynaott.com/4Xcqdofghuighhufge/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/1R8bF1d6/20240822-230344.png" group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢",Maasranga
 https://tvsen6.aynaott.com/dzxhhhbsdgtuiolui/index.m3u8
+
 #EXTINF:-1 group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢" tvg-logo="https://i.postimg.cc/59DTqkcr/20240822-230408.png",Channel 9
 https://tvsen6.aynaott.com/kajlsd57jnzxyo/index.m3u8
+
 #EXTINF:-1 group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢"tvg-logo="https://i.postimg.cc/0ys4hMyd/20240822-230446.png",Channel 24
+https://drk6xq0vhn.gpcdn.net/hls/channel_24.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/BnBz3S8W/20240822-230603.png" group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢",Ekattor HD
 https://tvsen6.aynaott.com/EWDrV5Qskaeryhajhjhjh/index.m3u8
-#EXTINF:-1,Drama 24
+
+#EXTINF:-1 group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢",Drama 24
 https://vods2.aynaott.com/gseriesDrama/index.m3u8
+
 #EXTINF:-1  tvg-logo="https://i.postimg.cc/xdj4TwHX/20240822-230629.png" group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢",Asian TV
 https://tvsen6.aynaott.com/pKb5kxftjhdfhxdfh/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/pd019sYq/20240822_230705.png" group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢",SA TV
 https://tvsen6.aynaott.com/rELXJLYUFGULIKBHBkdu/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/bYSFJHG9/20240822-230812.png" group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢",Deepto
 https://tvsen5.aynaott.com/tK2BNdfsdfsdf/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/kXrYt6K3/20240822-230901.png" group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢",Bangla Tv
 https://tvsen6.aynaott.com/serrhsrhnhnmm5LsyD4t/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Z54fVGww/20240822_230947.png" group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢",Nagorik
-https://box.bbaria.net/Nagorik_TV/tracks-v1a1/mono.m3u8
+
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/SKKgpWF8/20240822-231026.png" group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢",Ananda Tv
 https://tvsen6.aynaott.com/LeUAsthsyhhsrerytik/index.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/TYmSkqf3/20240822-230513.png" group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢",G TV
+https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/gazibdz.stream/playlist.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/gr9VXZTM/20240822-230259.png" group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢",Independent
 https://tvsen6.aynaott.com/Wef2Vaevlignobggyul/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/G2V7K9fD/20240822-230750.png" group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢",Jamuna
 https://tvsen6.aynaott.com/KGdZEdA7qzsdtjusdrjhadjhdh/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/hvmC5cF5/20240822_230837.png" group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢",DBC News
 https://tvsen6.aynaott.com/pF66Tkzxfnunutnusu/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/mr68ZtBn/20240822-231053.png"group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢",Movie Bangla
+http://alvetv.com/moviebanglatv/8080/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/wThf5qQt/20240822_230921.png" group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢",News 24
 https://tvsen6.aynaott.com/dsrhshRnsfmjsfj/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/1tkB62gc/20240822-231147.png" group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢",Ekhon
 https://tvsen6.aynaott.com/fbgZdfyjudjdj/index.m3u8
 
-
 #EXTINF:0,group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢",T Sports HD
-#EXTVLCOPT:network-caching=1000
 https://tvsen5.aynaott.com/Tndtrtnudrnurtmu/index.m3u8
-
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/L6MvsdFm/20240822-231309.png" group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢",Channel S
 https://app.ncare.live/live-orgin/channels.stream/live-orgin/channels.stream/chunks.m3u8
 
-
-
-
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/0QRnM89n/20240825-071012.png" group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢",Rajdhani
 https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/dQyBRGZR/eptv-large-1784915389231-9f42f1b48d424c8c.webp" group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢",EP TV
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/g06jByt1/entertv.jpg" group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢",Enter TV
 
 #EXTINF:-1 group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢"tvg-logo="https://i.postimg.cc/76GX5wLZ/20240822-231119.png",Nexus 
 https://tvsen6.aynaott.com/xdfhdjhfjjxxdxfjfgj/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/TYmSkqf3/20240822-230513.png" group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢",G TV
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/gazibdz.stream/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/ry4QcVbh/20240822-231240.png" group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢",Green TV
 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/ry4QcVbh/20240822-231240.png" group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢",Green TV
 
 #EXTINF:-1 tvg-logo="https://asset.bioscopelive.com/uploads/images/2025/08/11/thumbnails_58ebcef1efcc65837557de15952d2643_goplay_srk_tv_landscape.jpg" group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢",SRK
 https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8
-#EXTINF:0,Channel 16
+
+#EXTINF:0 group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢",Channel 16
 #EXTVLCOPT:network-caching=1000
 http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel16bd.stream/tracks-v1a1/mono.m3u8
-#EXTINF:0,DesheBideshe TV
+
+#EXTINF:0 group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢",DesheBideshe TV
 #EXTVLCOPT:network-caching=1000
 https://dbcanada.sonarbanglatv.com/deshebideshe/dbtv/index.m3u8
-#EXTINF:85,Deshi TV
+
+#EXTINF:1 group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢",Deshi TV
 #EXTVLCOPT:network-caching=1000
 https://deshitv.deshitv24.net/live/myStream/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/vTYq396x/20250529-071345.png" group-title="Bangladeshi",Peace TV Bangla
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/vTYq396x/20250529-071345.png" group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢",Peace TV Bangla
 https://dzkyvlfyge.erbvr.com/PeaceTvBangla/tracks-v3a1/mono.m3u8
 
 
-#EXTINF:0,Movie Bangla
-#EXTVLCOPT:network-caching=1000
-http://alvetv.com/moviebanglatv/8080/index.m3u8
+
 
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Kc7BJRCy/20240823-020704.png" group-title="𝐈𝐧𝐝𝐢𝐚𝐧 𝐁𝐚𝐧𝐠𝐥𝐚",Sananda Tv
 http://27.124.71.27/Zee_Bangla/tracks-v1a1/mono.m3u8
 
-
-
-
-
-
-
-
 #EXTINF:0,"𝐈𝐧𝐝𝐢𝐚𝐧 𝐁𝐚𝐧𝐠𝐥𝐚",Aakaash Aath 
 #EXTVLCOPT:network-caching=1000
 https://tvsen5.aynaott.com/Wm9Lv2RjZGT6/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/L8xzTtQY/k-Ug6WSk.jpg" group-title="𝐈𝐧𝐝𝐢𝐚𝐧 Bangla",ZB Cinema
-https://server.zillarbarta.com/ZBCINEMA/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/L8xzTtQY/k-Ug6WSk.jpg" group-title="𝐈𝐧𝐝𝐢𝐚𝐧 𝐁𝐚𝐧𝐠𝐥𝐚",ZB Cinema
+
+
 
 
 
@@ -142,10 +162,7 @@ https://server.zillarbarta.com/ZBCINEMA/index.m3u8
 #EXTVLCOPT:network-caching=1000
 https://live-dangal2.akamaized.net/liveabr/playlist.m3u8
 
-
-
-
-#EXTINF:0,Sony Entertainment SD
+#EXTINF:0,Sony Entertainment
 #EXTVLCOPT:network-caching=1000
 http://38.96.178.205/SONYHD/index.m3u8
 
@@ -169,14 +186,10 @@ https://d47ddb99.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3
 
 
 #EXTINF:-1,Zee Cinema HD
-https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ZeeCinemaAPAC.m3u8
+https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8
 
 #EXTINF:-1,Zee Action
 https://drk6xq0vhn.gpcdn.net/hls/zee_action_y1kb7mn3xd8vr5w_720/index.m3u8
-
-#EXTINF:0,Star Utsav Movies
-#EXTVLCOPT:network-caching=1000
-http://163.61.226.31:9981/stream/channelid/1225596390?profile=pass
 
 #EXTINF:-1,Sony Max
 https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8
@@ -198,14 +211,12 @@ https://d1rc86nwwc9fag.cloudfront.net/260723/smil:rishteycineplexukdev.smil/chun
 
 #EXTINF:0,Colors Cineplex Bollywood
 #EXTVLCOPT:network-caching=1000
-http://163.61.226.31:9981/stream/channelid/1709941389?profile=pass
+
 
 #EXTINF:0,Colors Cineplex Superhits
 #EXTVLCOPT:network-caching=1000
-http://163.61.226.31:9981/stream/channelid/2039746374?profile=pass
 
-#EXTINF:-1,Colors Cineplex Superhit
-http://live.balajibroadband.com:3500/live/1450.m3u8
+
 
 #EXTINF:0,Goldmines
 #EXTVLCOPT:network-caching=1000
@@ -232,12 +243,9 @@ https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-mp2ar4ca425xo.m3u8
 
 #EXTINF:0,The Movie Club +2 
 #EXTVLCOPT:network-caching=1000
-https://d3gnyty2vddhsg.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ytipwjqub3kf8/TMC2_IN.m3u8
+
 
 #EXTINF:-1,Hindi Movie Classic 24
-https://vods2.aynaott.com/hindimovies/index.m3u8
-
-#EXTINF:-1,Hindi Movies 3
 https://vods2.aynaott.com/hindimovies/index.m3u8
 
 #EXTINF:-1,All Time Movies
@@ -260,34 +268,21 @@ https://cc-up9j649x4thrj.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73d
 #EXTVLCOPT:network-caching=1000
 https://streams.tangotv.in/MHONEDILSE/ORIGIN/index.m3u8
 
-#EXTINF:0,AVA FAMILY
-#EXTVLCOPT:network-caching=1000
-https://familyhls.avatv.live/hls/stream.m3u8
-
-#EXTINF:0,AVA SERIES
-#EXTVLCOPT:network-caching=1000
-https://avaserieshls.wns.live/hls/stream.m3u8
 
 
 
 
-#EXTINF:-1,Sony Movies
-https://a-cdn.klowdtv.com/live1/smc_720p/chunks.m3u8
+
+
+
+
+
+
+
+
 
 #EXTINF:-1,Sony Pix
 https://drk6xq0vhn.gpcdn.net/hls/sony_pix_t8pz2vb6gd4ry1m.m3u8
-
-#EXTINF:0,EPIX TV
-#EXTVLCOPT:network-caching=1000
-https://go.skym3u.dev/live/c66a25/d95cfc23f8601af85bfd59bd33f2e37b943f8a7eb31ee444cd63f9ea1a8806f5a4075ba8548cbcb0f879df32b8bebb394ef4a05e3424a2c414cff896f0face297183ec11f20786ff7f54.m3u8?s=dcc106&id=kgpz.m3u
-
-#EXTINF:54,HBO
-#EXTVLCOPT:network-caching=1000
-https://go.skym3u.dev/live/c66a25/1bc3e0433dfa97a7dad89fbddd7579945def15451a978ffa0804da4513a0c1f6ea98c262df34fda73e2659a647c03df336b745ec671c904709a2a173c346ac5dc7f2f16a23.m3u8?s=dcc106&id=kgpz.m3u
-
-#EXTINF:0,HBO 2
-#EXTVLCOPT:network-caching=1000
-https://go.skym3u.dev/live/c66a25/a5b42e1dc5c9ec073792ee564cbb6431b97970602dd31d7ce787e5d26ed8deb590694e8bb94ae83f124493f5aa802f1435767eb0f559604e0bd37fe3a43673317a15a748b8f2c1e90359.m3u8?s=dcc106&id=kgpz.m3u
 
 #EXTINF:0,HBO 2
 #EXTVLCOPT:network-caching=1000
@@ -305,23 +300,9 @@ https://a-cdn.klowdtv.com/live1/smc_720p/chunks.m3u8
 #EXTVLCOPT:network-caching=1000
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/06862a07-6a92-4b4d-abc3-5fea131713b5/manifest.m3u8
 
-#EXTINF:0,Netmax TV
-#EXTVLCOPT:network-caching=1000
-https://es1.crystalweb.net:1936/netmaxtv/netmaxtv/playlist.m3u8
-
-
-
-
-
-
-
-
-
-
-
 #EXTINF:0,Movies Now
 #EXTVLCOPT:network-caching=1000
-http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/152387.ts
+
 
 #EXTINF:0,AMC
 #EXTVLCOPT:network-caching=1000
@@ -347,17 +328,6 @@ https://d6dg3ebeih71x.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a
 #EXTVLCOPT:network-caching=1000
 https://amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeentert-greatmovies-samsunguk/playlist.m3u8
 
-#EXTINF:-1 tvg-name="Rakuten TV Action Movies" tvg-logo="https://imgur.com/79g2kA.png?ref=skym3u.dev?ref=skym3u.dev" provider="skym3u.dev",Rakuten TV Action Movies
-https://54045f0c40fd442c8b06df076aaf1e85.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6065/master.m3u8#skym3u.dev
-
-#EXTINF:0,MNX 
-#EXTVLCOPT:network-caching=1000
-http://59.103.38.46:8000/play/a052/index.m3u8
-
-#EXTINF:0,Mix Hollywood 
-#EXTVLCOPT:network-caching=1000
-https://ml-pull-hwc.myco.io/MixTV/hls/index.m3u8
-
 #EXTINF:-1,Movies Action
 https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8
 
@@ -376,7 +346,7 @@ https://cdn.whiplash.cc/whiplash-cinema/index.m3u8
 #EXTINF:-1,Action Hollywood Movies
 https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/playlist/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8
 
-#EXTINF:0,EN | Classic Movies
+#EXTINF:0,Classic Movies
 #EXTVLCOPT:network-caching=1000
 https://30a-tv.com/feeds/pzaz/30atvmovies.m3u8
 
@@ -397,30 +367,24 @@ https://linear-899.frequency.stream/dist/cineverse/899/hls/master/playlist.m3u8
 
 
 
-
-
-
-
-
-
-
-
-
-
 #EXTINF:0,BBC News 
-#EXTVLCOPT:network-caching=1000
-https://xemzi.short.gy/1000015
+https://tvsen1.aynaott.com/shn6jGTk/index.m3u8
+
 #EXTINF:-1,CNN 
-https://tvsen6.aynaott.com/cnn/index.m3u8
+https://tvsen6.aynaott.com/cnndrhzdrhdhhbg/index.m3u8
+
 #EXTINF:36,Al Jazeera English
 #EXTVLCOPT:network-caching=1000
 https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
+
 #EXTINF:0,DW English 
 #EXTVLCOPT:network-caching=1000
 https://amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01644-amg01644c1-amgplt0343/playlist.m3u8
+
 #EXTINF:0,TRT World HD
 #EXTVLCOPT:network-caching=1000
 https://dash2.antik.sk/live/test_trt_world_atktv/playlist.m3u8
+
 #EXTINF:0,CNA International
 #EXTVLCOPT:network-caching=1000
 https://mumt05.tangotv.in/87NeALx2CNA/index.m3u8
@@ -428,14 +392,16 @@ https://mumt05.tangotv.in/87NeALx2CNA/index.m3u8
 #EXTINF:0,CNBC 
 #EXTVLCOPT:network-caching=1000
 https://amg01079-nbcuuk-amg01079c2-samsung-gb-1258.playouts.now.amagi.tv/playlist.m3u8
+
 #EXTINF:60,Bloomberg Originals 
 #EXTVLCOPT:network-caching=1000
 https://bloomberg.com/media-manifest/streams/qt.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/ZnTTqdP5/Aaj-Tak-HD-v2.webp" group-title="𝐈𝐧𝐝𝐢𝐚𝐧 News",Aaj Tak HD
 https://aajtaklive-amd.akamaized.net/hls/live/2014416/aajtak/aajtaklive/live_720p/chunks.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/26xDgSs9/NDTV.webp" group-title="𝐈𝐧𝐝𝐢𝐚𝐧 News",NDTV Hindi
 https://ndtvindiaelemarchana.akamaized.net/hls/live/2003679-b/ndtvindia/master.m3u8
-
 
 
 

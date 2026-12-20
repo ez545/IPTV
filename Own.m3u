@@ -203,7 +203,7 @@ https://streams.tangotv.in/B4UKADAK/ORIGIN/index.m3u8
 
 #EXTINF:0,B4U Movies 
 #EXTVLCOPT:network-caching=1000
-https://streams.tangotv.in/B4UMOVIES/ORIGIN/index.m3u8
+https://cdn.pishow.tv/ott/live/419/master.m3u8
 
 #EXTINF:0,Colors Cineplex
 #EXTVLCOPT:network-caching=1000
